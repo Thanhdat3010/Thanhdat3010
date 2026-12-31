@@ -3,49 +3,17 @@
 </p>
 
 <p align="center">
-  <a href="#publications">Publications</a> &nbsp;·&nbsp;
-  <a href="#research">Research</a> &nbsp;·&nbsp;
-  <a href="#retrieval">Retrieval</a> &nbsp;·&nbsp;
   <a href="#applications">Applications</a> &nbsp;·&nbsp;
   <a href="#coursework">Coursework</a>
 </p>
 
 I'm **Truong Thanh Dat**, an undergraduate researcher at the Faculty of Information Technology, University of Science, VNU-HCM.
 
-My research interests span **low-resource machine translation**, **speech recognition**, and **computer vision**, with a focus on data augmentation and model representations. This page brings together my publications, research code, and applied projects.
-
-<a id="publications"></a>
-## Selected publications
-
-**Camouflaged Semantic Partitioning: A Context-Aware Data Augmentation Framework for Camouflaged Object Detection Using Heterogeneous Feature Fusion**  
-**Dat Truong**, Hung Nguyen, Tam Pham, and Tung Le  
-*IUKM 2026 · First author*  
-[Paper · Springer](https://link.springer.com/chapter/10.1007/978-981-92-5644-0_15) · [Code](https://github.com/Thanhdat3010/CSP)
-
-**Not All Data Augmentation Works: A Typology-Aware Study for Low-Resource Neural Machine Translation in Vietnamese Ethnic Minority Languages**  
-*AAAI-26 Workshop · LM4UC*  
-[Paper · OpenReview](https://openreview.net/forum?id=XziOk4BTfv)
+My research interests span **low-resource machine translation**, **speech recognition**, and **computer vision**, with a focus on data augmentation and model representations.
 
 ## Research toolkit
 
 **Tools across these projects:** Python · PyTorch · Hugging Face Transformers · React · JavaScript · C++
-
-<a id="research"></a>
-## AI & research
-
-| Project | Focus |
-| :--- | :--- |
-| **[PhonoRepair](https://github.com/Thanhdat3010/PhonoRepair)** | Research on intermediate representation repair for frozen speech recognition models and pathological speech. |
-| **[TSSA](https://github.com/Thanhdat3010/TSSA)** | Target-side semantic anchoring for low-resource neural machine translation. |
-| **[LongAttention](https://github.com/Thanhdat3010/Long_attention)** | Gated long-range attention experiments for document-level machine translation. |
-| **[CSP](https://github.com/Thanhdat3010/CSP)** | A context-synchronized data augmentation pipeline for camouflaged object detection. |
-
-<a id="retrieval"></a>
-## Video retrieval & challenges
-
-| Project | Focus |
-| :--- | :--- |
-| **[V-GATE · AIC2026](https://github.com/Thanhdat3010/AIC2026)** | Multimodal video retrieval, question answering, and temporal event search for AI Challenge HCMC 2026. |
 
 <a id="applications"></a>
 ## Web applications
