@@ -2,11 +2,6 @@
   <img src="assets/header.svg" alt="Truong Thanh Dat — AI Research · Language, Speech and Vision" width="100%" />
 </p>
 
-<p align="center">
-  <a href="#applications">Applications</a> &nbsp;·&nbsp;
-  <a href="#coursework">Coursework</a>
-</p>
-
 I'm **Truong Thanh Dat**, an undergraduate researcher at the Faculty of Information Technology, University of Science, VNU-HCM.
 
 My research interests span **low-resource machine translation**, **speech recognition**, and **computer vision**, with a focus on data augmentation and model representations.
@@ -14,19 +9,6 @@ My research interests span **low-resource machine translation**, **speech recogn
 ## Research toolkit
 
 **Tools across these projects:** Python · PyTorch · Hugging Face Transformers · React · JavaScript · C++
-
-<a id="applications"></a>
-## Web applications
-
-<details>
-<summary>Explore portfolio</summary>
-
-
-| Project | Focus |
-| :--- | :--- |
-| **[Portfolio](https://github.com/Thanhdat3010/portfolio)** | A personal portfolio website built with React, based on an existing portfolio template. |
-
-</details>
 
 <a id="coursework"></a>
 ## Coursework
