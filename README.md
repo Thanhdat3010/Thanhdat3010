@@ -19,7 +19,6 @@ My research interests span **low-resource machine translation**, **speech recogn
 
 | Project | Focus |
 | :--- | :--- |
-| **[Crossing Game](https://github.com/Thanhdat3010/CrossingGame)** | An SAO-inspired road-crossing game built with C++ and SDL3 for object-oriented programming coursework. |
 | **[Study Assistant](https://github.com/Thanhdat3010/lab01-Thanhdat3010)** | A Python study-assistant starter project for CSC10014 coursework. |
 
 </details>
